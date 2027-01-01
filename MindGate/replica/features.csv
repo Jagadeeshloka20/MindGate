@@ -1,0 +1,18 @@
+feature,area,priority,screenzen,brainpal,mindgate_v1,mindgate_v2,notes
+Pause screen before open,core,P0,yes,no,yes,yes,with breathing circle
+Delay grows per open,core,P0,yes,no,no,yes,base + step per open, capped at 120 s
+Daily time limit per app,core,P0,yes,no,yes,yes,
+Daily open limit per app,core,P1,yes,no,no,yes,
+Scroll counter,core,P0,no,yes,no,yes,counts swipes with 0.9 s debounce
+Scroll cap blocks app,core,P0,no,yes (Pro),no,yes,free
+Brain state visual,engagement,P1,no,yes,no,yes,emoji + label
+Streak,engagement,P1,yes,yes,no,yes,days under total-minutes goal
+Quiet hours (sleep/family),core,P1,yes,no,no,yes,one window, wraps midnight
+7-day chart,stats,P1,yes,yes,no,yes,
+Mindful alternative idea,engagement,P2,yes,no,no,yes,random suggestion
+Custom block message,polish,P2,yes,no,no,no,next
+Per-app different limits,core,P1,yes,no,no,no,next
+Strict mode / hard lock settings,core,P2,yes,no,no,no,next
+Website blocking,core,P3,yes,no,no,no,needs more accessibility work
+Friends and scroll battles,social,P3,no,yes,no,no,needs backend
+Accessibility disclosure dialog,compliance,P0,n/a,n/a,no,yes,required for Play
